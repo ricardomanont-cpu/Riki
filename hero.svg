@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#9ed3ff"/><stop offset="1" stop-color="#f8d98a"/></linearGradient></defs>
+<rect width="1600" height="900" fill="url(#g)"/>
+<path d="M0 620 C300 500 520 750 850 610 S1300 480 1600 620 V900 H0Z" fill="#7cc38b"/>
+<path d="M0 720 C340 590 620 820 970 690 S1350 610 1600 730 V900 H0Z" fill="#345f89"/>
+<rect x="520" y="520" width="560" height="160" rx="35" fill="#fff"/>
+<rect x="610" y="545" width="290" height="80" rx="12" fill="#0b63ce"/>
+<circle cx="650" cy="690" r="62" fill="#08233f"/><circle cx="950" cy="690" r="62" fill="#08233f"/>
+<text x="800" y="600" text-anchor="middle" font-family="Arial" font-size="42" font-weight="700" fill="#fff">RICO TAXI AND TOUR</text>
+</svg>

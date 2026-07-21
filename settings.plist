@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>adCounter</key>
+	<real>0.0</real>
+	<key>adFreePeriod</key>
+	<string>30</string>
+	<key>com.appeclectic.skytrack</key>
+	<dict>
+		<key>adUnitID</key>
+		<string>ca-app-pub-4430003125210738/5067362141</string>
+	</dict>
+	<key>lastSettingsUpdate</key>
+	<date>2021-07-10T23:59:04Z</date>
+	<key>maxAdFreePeriod</key>
+	<string>100</string>
+	<key>showAdDelay</key>
+	<string>2.0</string>
+	<key>showAdThreshold</key>
+	<string>1.5</string>
+	<key>uk.co.miflights.miflightboardlite</key>
+	<dict>
+		<key>adUnitID</key>
+		<string>ca-app-pub-4430003125210738/4137027204</string>
+		<key>proVersionAppID</key>
+		<string>727297302</string>
+	</dict>
+	<key>uk.co.miflights.miflightradarlite</key>
+	<dict>
+		<key>adUnitID</key>
+		<string>ca-app-pub-4430003125210738/5295276804</string>
+		<key>proVersionAppID</key>
+		<string>933997029</string>
+	</dict>
+	<key>uk.co.miflights.miflightslite</key>
+	<dict>
+		<key>adUnitID</key>
+		<string>ca-app-pub-4430003125210738/9106904002</string>
+		<key>proVersionAppID</key>
+		<string>525956148</string>
+	</dict>
+</dict>
+</plist>
